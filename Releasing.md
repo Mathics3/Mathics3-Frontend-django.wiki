@@ -7,7 +7,7 @@
 Update `__version__` in `mathics_django/version.py`.
 
 
-    $ source mathics-django/version.py # to set in POSIX shell
+    $ source mathics_django/version.py # to set in POSIX shell
     $ echo $__version__
     $ git commit -m"Get ready for release $__version__" .
 
@@ -30,21 +30,21 @@ http://rst.ninjs.org/ can be used for checking the RsT.
 Todo: turn this into a script in `admin-tools`
 
 	$ [[ ! -d /tmp/gittest ]] && mkdir /tmp/gittest; pushd /tmp/gittest
-	$ pyenv local 3.7.7  # Use a version that is not the most recent
-	$ pip install -e git://github.com/mathics3/mathicsscript.git#egg=mathicsscript
-	$ mathicsscript --version # see that new version appears
-	$ mathicsscript -e "1+2"
-	$ pip uninstall mathicsscript
+	$ pyenv local 3.7.9
+	$ pip install -e git://github.com/mathics3/mathics-django.git#egg=mathics_django
+	$ mathicsserver --version # see that new version appears
+	$ mathicsserver
+	$ pip uninstall mathics-django
 	$ popd
 
 # Make packages and check
 
     $ (cd ./admin-tools && bash ./make-dist.sh)
-	$ twine check dist/mathicsscript-$__version__*
+	$ twine check dist/Mathics_Django-$__version__*
 
 # Release on Github
 
-Goto https://github.com/mathics3/mathicsscript/releases/new
+Goto https://github.com/Mathics3/mathics-django/releases/new
 
 Now check the *tagged* release. (Checking the untagged release was previously done).
 
@@ -52,18 +52,17 @@ Todo: turn this into a script in `admin-tools`
 
 	$ git pull # to pull down new tag
     $ pushd /tmp/gittest
-	$ pyenv local 3.7.7 # Use a version that is not the most recent
-	$ pip install -e git://github.com/mathics3/mathicsscript.git@${__version__}#egg=mathicsscript
-	$ mathicsscript -e "1+2"
+	$ pip install -e git://github.com/mathics3/mathics-django.git@${__version__}#egg=mathics_django
+	$ mathicsserver --version # see that new version appears
 	$ mathicsserver
-	$ pip uninstall mathicsscript
+	$ pip uninstall mathics-django
 	$ popd
 
 # Upload the release to PyPI
 
 Upload it to PyPI with twine
 ```bash
-$ twine upload dist/mathics_django-${__version__}*
+$ twine upload dist/Mathics_Django-${__version__}*
 ```
 
 Move uploaded versiosn to `dist/uploaded`.
