@@ -31,10 +31,10 @@ Todo: turn this into a script in `admin-tools`
 
 	$ [[ ! -d /tmp/gittest ]] && mkdir /tmp/gittest; pushd /tmp/gittest
 	$ pyenv local 3.7.9
-	$ pip install -e git://github.com/mathics3/mathics-django.git#egg=mathics_django
+	$ pip install -e git://github.com/Mathics3/mathics-django.git#egg=Mathics_Django
 	$ mathicsserver --version # see that new version appears
 	$ mathicsserver
-	$ pip uninstall mathics-django
+	$ pip uninstall Mathics_Django
 	$ popd
 
 # Make packages and check
