@@ -52,10 +52,10 @@ Todo: turn this into a script in `admin-tools`
 
 	$ git pull # to pull down new tag
     $ pushd /tmp/gittest
-	$ pip install -e git://github.com/mathics3/mathics-django.git@${__version__}#egg=mathics_django
+	$ pip install -e git://github.com/Mathics3/Mathics-django.git@${__version__}#egg=Mathics_Django
 	$ mathicsserver --version # see that new version appears
 	$ mathicsserver
-	$ pip uninstall mathics-django
+	$ pip uninstall Mathics-Django
 	$ popd
 
 # Upload the release to PyPI
