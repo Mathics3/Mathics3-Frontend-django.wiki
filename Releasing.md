@@ -16,7 +16,7 @@ Update `__version__` in `mathics_django/version.py`.
 
     $ make ChangeLog
 
-Update `NEWS.md` from `ChangeLog`.
+Update `CHANGES.rst` from `ChangeLog`.
 
 
     $ make check
