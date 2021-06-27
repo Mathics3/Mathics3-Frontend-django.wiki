@@ -39,7 +39,7 @@ Todo: turn this into a script in `admin-tools`
 
 # Make packages and check
 
-        $ bash ./admin-tools/make-dist.sh
+        $ make dist
         $ twine check dist/Mathics_Django-$__version__*
 
 # Release on Github
