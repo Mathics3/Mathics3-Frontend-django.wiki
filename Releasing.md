@@ -29,14 +29,14 @@ http://rst.ninjs.org/ can be used for checking the RsT.
 
 Todo: turn this into a script in `admin-tools`
 
-	$ [[ ! -d /tmp/gittest ]] && mkdir /tmp/gittest; pushd /tmp/gittest
-	$ pyenv local 3.7.9
-	$ pip install -e git://github.com/Mathics3/mathics-django.git#egg=Mathics_Django
+        $ [[ ! -d /tmp/gittest ]] && mkdir /tmp/gittest; pushd /tmp/gittest
+        $ pyenv local 3.7.9
+        $ pip install -e git://github.com/Mathics3/mathics-django.git#egg=Mathics_Django
         $ cd src/mathics-django
-	$ mathicsserver --version # see that new version appears
-	$ mathicsserver
-	$ pip uninstall Mathics_Django
-	$ popd
+        $ mathicsserver --version # see that new version appears
+        $ mathicsserver
+        $ pip uninstall Mathics_Django
+        $ popd
 
 # Make packages and check
 
@@ -51,14 +51,14 @@ Now check the *tagged* release. (Checking the untagged release was previously do
 
 Todo: turn this into a script in `admin-tools`
 
-	$ git pull # to pull down new tag
+        $ git pull # to pull down new tag
         $ pushd /tmp/gittest
-	$ pip install -e git://github.com/Mathics3/Mathics-django.git@${__version__}#egg=Mathics_Django
+        $ pip install -e git://github.com/Mathics3/Mathics-django.git@${__version__}#egg=Mathics_Django
         $ cd src/mathicsserver
-	$ mathicsserver --version # see that new version appears
-	$ mathicsserver
-	$ pip uninstall Mathics-Django
-	$ popd
+        $ mathicsserver --version # see that new version appears
+        $ mathicsserver
+        $ pip uninstall Mathics-Django
+        $ popd
 
 # Upload the release to PyPI
 
