@@ -29,19 +29,20 @@ http://rst.ninjs.org/ can be used for checking the RsT.
 
 Todo: turn this into a script in `admin-tools`
 
-        $ [[ ! -d /tmp/gittest ]] && mkdir /tmp/gittest; pushd /tmp/gittest
-        $ pyenv local 3.7.9
-        $ pip install -e git://github.com/Mathics3/mathics-django.git#egg=Mathics_Django
-        $ cd src/mathics-django
-        $ mathicsserver --version # see that new version appears
-        $ mathicsserver
-        $ pip uninstall Mathics_Django
-        $ popd
+    $ [[ ! -d /tmp/gittest ]] && mkdir /tmp/gittest; pushd /tmp/gittest
+    $ pyenv local 3.7.9
+    $ pip install -e git://github.com/Mathics3/mathics-django.git#egg=Mathics_Django
+    $ cd src/mathics-django
+    $ make
+    $ mathicsserver --version # see that new version appears
+    $ mathicsserver
+    $ pip uninstall Mathics_Django
+    $ popd
 
 # Make packages and check
 
-        $ make dist
-        $ twine check dist/Mathics_Django-$__version__*
+    $ make dist
+    $ twine check dist/Mathics_Django-$__version__*
 
 # Release on Github
 
@@ -51,14 +52,15 @@ Now check the *tagged* release. (Checking the untagged release was previously do
 
 Todo: turn this into a script in `admin-tools`
 
-        $ git pull # to pull down new tag
-        $ pushd /tmp/gittest
-        $ pip install -e git://github.com/Mathics3/Mathics-django.git@${__version__}#egg=Mathics_Django
-        $ cd src/mathicsserver
-        $ mathicsserver --version # see that new version appears
-        $ mathicsserver
-        $ pip uninstall Mathics-Django
-        $ popd
+    $ git pull # to pull down new tag
+    $ pushd /tmp/gittest
+    $ pip install -e git://github.com/Mathics3/Mathics-django.git@${__version__}#egg=Mathics_Django
+    $ cd src/mathics-django
+    $ make 
+    $ mathicsserver --version # see that new version appears
+    $ mathicsserver
+    $ pip uninstall Mathics-Django
+    $ popd
 
 # Upload the release to PyPI
 
