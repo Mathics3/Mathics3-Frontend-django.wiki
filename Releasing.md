@@ -23,7 +23,7 @@ Update `CHANGES.rst` from `ChangeLog`.
     $ git commit --amend .
     $ git push   # get CI testing going early
 
-http://rst.ninjs.org/ can be used for checking the RsT.
+https://livesphinx.herokuapp.com/ can be used for checking the RsT.
 
 # Check package from github
 
