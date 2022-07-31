@@ -30,8 +30,8 @@ https://livesphinx.herokuapp.com/ can be used for checking the RsT.
 Todo: turn this into a script in `admin-tools`
 
     $ [[ ! -d /tmp/gittest ]] && mkdir /tmp/gittest; pushd /tmp/gittest
-    $ pyenv local 3.7.9
-    $ pip install -e git://github.com/Mathics3/mathics-django.git#egg=Mathics_Django
+    $ pyenv local pyston-2.3.3
+    $ pip install -e git+https://github.com/Mathics3/mathics-django.git#egg=Mathics_Django
     $ cd src/mathics-django
     $ make
     $ mathicsserver --version # see that new version appears
