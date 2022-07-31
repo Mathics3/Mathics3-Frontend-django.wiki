@@ -54,7 +54,7 @@ Todo: turn this into a script in `admin-tools`
 
     $ git pull # to pull down new tag
     $ pushd /tmp/gittest
-    $ pip install -e git://github.com/Mathics3/Mathics-django.git@${__version__}#egg=Mathics_Django
+    $ pip install -e git+https://github.com/Mathics3/Mathics-django.git@${__version__}#egg=Mathics_Django
     $ cd src/mathics-django
     $ make 
     $ mathicsserver --version # see that new version appears
