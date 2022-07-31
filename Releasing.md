@@ -59,6 +59,7 @@ Todo: turn this into a script in `admin-tools`
     $ make 
     $ mathicsserver --version # see that new version appears
     $ mathicsserver
+    # Run gallery and about and check documentation. 
     $ pip uninstall Mathics-Django
     $ popd
 
