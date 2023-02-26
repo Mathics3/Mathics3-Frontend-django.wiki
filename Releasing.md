@@ -9,6 +9,10 @@ Update `__version__` in `mathics_django/version.py`.
 
     $ source mathics_django/version.py # to set in POSIX shell
     $ echo $__version__
+
+# Make release branch:
+
+    $ git checkout -b release-$__version__
     $ git commit -m"Get ready for release $__version__" .
 
 
@@ -25,12 +29,15 @@ Update `CHANGES.rst` from `ChangeLog`.
 
 https://livesphinx.herokuapp.com/ can be used for checking the RsT.
 
-# Check package from github
+# Check package from github, then...
+
+    $ get checkout master
+	$ git pull origin HEAD
 
 Todo: turn this into a script in `admin-tools`
 
     $ [[ ! -d /tmp/gittest ]] && mkdir /tmp/gittest; pushd /tmp/gittest
-    $ pyenv local pyston-2.3.3
+    $ pyenv local pyston-2.3.4
     $ pip install -e git+https://github.com/Mathics3/mathics-django.git#egg=Mathics_Django
     $ cd src/mathics-django
     $ make
@@ -56,10 +63,10 @@ Todo: turn this into a script in `admin-tools`
     $ pushd /tmp/gittest
     $ pip install -e git+https://github.com/Mathics3/Mathics-django.git@${__version__}#egg=Mathics_Django
     $ cd src/mathics-django
-    $ make 
+    $ make
     $ mathicsserver --version # see that new version appears
     $ mathicsserver
-    # Run gallery and about and check documentation. 
+    # Run gallery and about and check documentation.
     $ pip uninstall Mathics-Django
     $ popd
 
@@ -70,7 +77,7 @@ Upload it to PyPI with twine
 $ twine upload dist/Mathics_Django-${__version__}*
 ```
 
-Move uploaded versiosn to `dist/uploaded`.
+Move uploaded versions to `dist/uploaded`.
 
 # Post-Release
 
