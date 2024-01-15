@@ -1,3 +1,17 @@
+<!-- markdown-toc start - Don't edit this section. Run M-x markdown-toc-refresh-toc -->
+**Table of Contents**
+
+- [Get latest sources:](#get-latest-sources)
+- [Change version in mathics_django/version.py](#change-version-in-mathics_djangoversionpy)
+- [Make release branch:](#make-release-branch)
+- [Update Changes](#update-changes)
+- [Check package from github, then...](#check-package-from-github-then)
+- [Make packages and check](#make-packages-and-check)
+- [Release on Github](#release-on-github)
+- [Upload the release to PyPI](#upload-the-release-to-pypi)
+- [Post-Release](#post-release)
+
+<!-- markdown-toc end -->
 # Get latest sources:
 
     $ git pull
