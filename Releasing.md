@@ -65,7 +65,7 @@ https://livesphinx.herokuapp.com/ can be used for checking the RsT.
 Todo: turn this into a script in `admin-tools`
 
     $ [[ ! -d /tmp/gittest ]] && mkdir /tmp/gittest; pushd /tmp/gittest
-    $ pyenv local pyston-2.3.4
+    $ pyenv local 3.13.5  # Not the most recent Python version in a release
     $ pip install -e git+https://github.com/Mathics3/mathics-django.git#egg=Mathics_Django
     $ cd src/mathics-django
     $ make
@@ -79,7 +79,7 @@ Todo: turn this into a script in `admin-tools`
     $ make dist
     $ twine check dist/Mathics_Django-$__version__*
 
-# Release on Github
+# Release on GitHub
 
 Goto https://github.com/Mathics3/mathics-django/releases/new
 
@@ -87,14 +87,14 @@ Now check the *tagged* release. (Checking the untagged release was previously do
 
 Todo: turn this into a script in `admin-tools`
 
-    $ git pull # to pull down new tag
+    $ git pull # to pull down the new tag
     $ pushd /tmp/gittest
     $ pip install -e git+https://github.com/Mathics3/Mathics-django.git@${__version__}#egg=Mathics_Django
     $ cd src/mathics-django
     $ make
     $ mathicsserver --version # see that new version appears
     $ mathicsserver
-    # Run gallery and about and check documentation.
+    # Run "gallery" and "about", and check documentation.
     $ pip uninstall Mathics-Django
     $ popd
 
