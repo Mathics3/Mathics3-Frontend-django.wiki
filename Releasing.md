@@ -7,7 +7,7 @@
 - [Update Changes](#update-changes)
 - [Check package from github, then...](#check-package-from-github-then)
 - [Make packages and check](#make-packages-and-check)
-- [Release on Github](#release-on-github)
+- [Release on GitHub](#release-on-github)
 - [Upload the release to PyPI](#upload-the-release-to-pypi)
 - [Post-Release](#post-release)
 
@@ -15,6 +15,8 @@
 # Get latest sources:
 
     $ git pull
+
+If we are tracking an API change, check `.github/workflows` to see if we can use PyPI packages instead of GitHub repositories.
 
 # Change version in mathics_django/version.py
 
@@ -40,7 +42,7 @@ Update `__version__` in `mathics_django/version.py`.
 
     $ codespell ChangeLog
 
-If ChangeLog has spelling typos, make the corrections and:
+If ``ChangeLog`` has spelling typos, make the corrections and:
 
     $ cp ChangeLog ChangeLog-spell-corrected
     $ mv ChangeLog.orig ChangeLog
