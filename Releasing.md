@@ -36,16 +36,13 @@ Update `__version__` in `mathics_django/version.py`.
 
     $ make ChangeLog
     $ codespell ChangeLog
-    # Fix errors and rename to ChangeLog.spell-corrected
-    $ mv -v ChangeLog.orig ChangeLog
-    $ diff -u ChangeLog ChangeLog.spell-corrected > ChangeLog-spell-corrected.diff
 
-    $ codespell ChangeLog
-
-If ``ChangeLog`` has spelling typos, make the corrections and:
+If ChangeLog has spelling typos, make the corrections and:
 
     $ cp ChangeLog ChangeLog-spell-corrected
-    $ mv ChangeLog.orig ChangeLog
+    $ mv -v ChangeLog.orig ChangeLog
+    $ diff -u ChangeLog ChangeLog.spell-corrected > ChangeLog-spell-corrected.diff
+    $ codespell ChangeLog
     $ make ChangeLog
     $ diff -u ChangeLog ChangeLog-spell-corrected
 
