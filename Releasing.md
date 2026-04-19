@@ -35,7 +35,7 @@ Update `__version__` in `mathics_django/version.py`.
 # Update Changes
 
     $ make ChangeLog
-    $ codespell ChangeLog
+    $ head -n 200 ChangeLog | codespell -
 
 If ChangeLog has spelling typos, make the corrections and:
 
@@ -69,18 +69,26 @@ Todo: turn this into a script in `admin-tools`
 
     $ [[ ! -d /tmp/gittest ]] && mkdir /tmp/gittest; pushd /tmp/gittest
     $ pyenv local 3.13.5  # Not the most recent Python version in a release
-    $ pip install -e git+https://github.com/Mathics3/mathics-django.git#egg=Mathics_Django
-    $ cd src/mathics-django
+    $ pip install -e git+https://github.com/Mathics3/Mathics3-django.git#egg=Mathics3_django
+    $ cd src/mathics3-django
     $ make
     $ mathicsserver --version # see that new version appears
     $ mathicsserver
-    $ pip uninstall Mathics_Django
+    $ pip uninstall Mathics3_django
     $ popd
 
 # Make packages and check
 
-    $ make dist
-    $ twine check dist/Mathics_Django-$__version__*
+    $ ./admin-tools/make-dist.sh
+    $ twine check dist/mathics3_django-$__version__*
+    $ tar -tf dist/mathics3_django-$__version__tar.gz
+
+Try out the tar or the wheel in a separate Python version
+
+    $ cd dist
+    $ pyenv local *not_currenv_python*
+	$ pip install mathics3_django-${__version__}-py3-none-any.whl
+	$ cd ..
 
 # Release on GitHub
 
