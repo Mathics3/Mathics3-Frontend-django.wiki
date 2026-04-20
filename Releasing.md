@@ -72,8 +72,8 @@ Todo: turn this into a script in `admin-tools`
     $ pip install -e git+https://github.com/Mathics3/Mathics3-django.git#egg=Mathics3_django
     $ cd src/mathics3-django
     $ make
-    $ mathicsserver --version # see that new version appears
-    $ mathicsserver
+    $ Mathics3server --version # see that new version appears
+    $ Mathics3server
     $ pip uninstall Mathics3_django
     $ popd
 
@@ -81,13 +81,15 @@ Todo: turn this into a script in `admin-tools`
 
     $ ./admin-tools/make-dist.sh
     $ twine check dist/mathics3_django-$__version__*
-    $ tar -tf dist/mathics3_django-$__version__tar.gz
+    $ tar -tf dist/mathics3_django-${__version__}.tar.gz
 
 Try out the tar or the wheel in a separate Python version
 
     $ cd dist
     $ pyenv local *not_currenv_python*
 	$ pip install mathics3_django-${__version__}-py3-none-any.whl
+    $ Mathics3Server --help
+    $ Mathics3Server --version
 	$ cd ..
 
 # Release on GitHub
@@ -100,20 +102,19 @@ Todo: turn this into a script in `admin-tools`
 
     $ git pull # to pull down the new tag
     $ pushd /tmp/gittest
-    $ pip install -e git+https://github.com/Mathics3/Mathics-django.git@${__version__}#egg=Mathics_Django
+    $ pip install -e git+https://github.com/Mathics3/Mathics3-django.git@${__version__}#egg=Mathics3_django
     $ cd src/mathics-django
-    $ make
-    $ mathicsserver --version # see that new version appears
-    $ mathicsserver
+    $ Mathics3server --version # see that new version appears
+    $ Mathics3server
     # Run "gallery" and "about", and check documentation.
-    $ pip uninstall Mathics-Django
+    $ pip uninstall Mathics3-django
     $ popd
 
 # Upload the release to PyPI
 
 Upload it to PyPI with twine
 ```bash
-$ twine upload dist/Mathics_Django-${__version__}*
+$ twine upload dist/mathics3_django-${__version__}*s
 ```
 
 Move uploaded versions to `dist/uploaded`.
